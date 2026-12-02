@@ -1,0 +1,13 @@
+data/
+datasets/
+outputs/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npy
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
