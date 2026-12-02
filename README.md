@@ -75,7 +75,7 @@ tools/      helper utilities
 
 ## Citation
 
-If you use this code, please cite the accompanying paper.
+In Progress
 
 ## Contact
 
